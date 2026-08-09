@@ -1,0 +1,71 @@
+
+.box{
+    position: relative;
+    padding-bottom: 80px;
+    margin-left: 8rem;
+    margin: 0 auto;  
+    height: 300px;
+    width: 800px;
+    background: #fff;
+    border:none;
+    text-align: center; 
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    margin-top: -130px;
+}
+
+.lead{
+    height: 72px;
+    font-family: "Poppins" , sans-serif;
+    font-size: 16px;
+    color: #343434;
+    text-align: justify;
+    padding-left: 50px;
+     padding-right: 50px;
+    padding-top: 30px;
+    
+}
+
+.testimonial_taital{
+    color: #373736;
+    font-size: 40px;
+    font-family: "Poppins" , sans-serif;
+    font-weight: 600;
+    padding: 0px 0px 10px;
+    margin-left: 0px;
+}
+
+.carousel{
+    margin-bottom: 200px;
+}
+
+.marri{
+    margin-top: 70px;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.box img {
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 100% 100%;
+  padding: 20px;
+}
+
+.carousel-control-prev-icon {
+  background-color: #ff69b4;   
+}
+.carousel-control-next-icon {
+  background-color: #ff69b4;      
+}
+

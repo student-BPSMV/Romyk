@@ -1,0 +1,103 @@
+
+.foot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 590px;
+    color: #666666;
+    font-size: 14px;
+    font-family: "Poppins" , sans-serif;
+    background-color: #262526;
+    padding: 90px 0px;
+}
+
+.foot_taital{
+    height: 56px;
+    width: 240px;
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 600;
+    font-family: "Poppins" , sans-serif;
+    background-color: #262526;
+    padding: 0px 0px 10px;
+    margin-top: 10px;
+    margin-left: 40px;
+}
+
+.listitems{
+    height: 55px;
+    width: 300px;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 20px 20px 0px 0px;
+    margin-left: 30px;
+}
+
+hr{
+    color:#FFFFFF;
+    margin-top: 2px;
+    margin-left: 30px;
+}
+
+.hr1{
+    color:#FFFFFF;
+    margin-top: -30px;
+    margin-left: 65px;
+    height: 1px;
+    width: 200px;
+}
+
+.foot_button{
+    height: 48px;
+    width: 150px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Poppins" , sans-serif;
+    background-color: #FC95C4;
+    padding: 10px 0px;
+    margin-left: -85px;
+}
+
+.right_list{
+    display: flex;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-family: "Poppins" , sans-serif;
+    padding: 0px 2px 0px 6px;
+    gap: 30px;
+    margin-right: 80px;
+    margin-top: -190px;
+}
+
+.news{
+    height: 33px;
+    width: 580px;
+    font-size: 20px;
+    color: #FFFFFF;
+    margin: 130px 0px 0px;
+    padding: 0px 0px 10px;
+    margin-left: -145px;
+}
+
+.input_class{
+    color: #262526;
+    height: 55px;
+    width: 460px;
+    background-color: #FFFFFF;
+    margin: 10px 0px 0px;
+    padding: 5px 10px 0px;
+}
+
+.right-content{
+    position: relative;
+}
+
+.subs{
+    height: 56px;
+    width: 150px;
+    position: absolute;
+    top: 7px;
+    left: 550px;
+
+}

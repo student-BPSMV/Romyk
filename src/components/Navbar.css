@@ -1,0 +1,54 @@
+
+.container-fluid{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_list{
+    list-style: none;
+    display:flex;
+    gap: 37px; 
+    margin: 0px 6px;
+    padding: 3px 15px;
+    font-family: "Poppins" , sans-serif;
+    font-size: 18px;
+    
+}
+
+.nav_right {
+  display: flex;
+  align-items: center;
+}
+
+.items_1{
+    color:#FC95C4;
+    font-family: "Poppins" , sans-serif;
+    font-size: 18px;
+    margin: 0px 3px;
+    padding: 3px 3px;
+}
+
+.items{
+    color:#222222;
+    font-family: "Poppins" , sans-serif;
+    font-size: 18px;
+    margin: 0px 3px;
+    padding: 3px 3px;
+}
+
+.items:hover{
+    color:#FC95C4;
+}
+
+.login{
+    color:#222222;
+    font-family: "Poppins" , sans-serif;
+    font-size: 18px;
+    padding: 0px 50px 0px 30px;
+}
+
+.login:hover{
+    color:#FC95C4;
+}
+

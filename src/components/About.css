@@ -1,0 +1,42 @@
+.container{
+    display: flex;
+    margin-top: 150px;
+}
+
+.sidebar{
+    margin-left: 80px;
+}
+.about_img{
+    height: 700px;
+    width: 550px;
+}
+
+.about_taital{
+    height: 45;
+    width: 350px;
+    color: #373736;
+    text-align: left;
+    font-size: 40px;
+    font-weight: 600;
+    font-family: "Poppins" , sans-serif;
+    padding: 120px 0px 10px;
+}
+
+.about_para{
+    height: 193px;
+    width: 450px;
+    font-size: 16px;
+    text-align: left;
+    font-family: "Poppins" , sans-serif;
+    margin: 20px 20px 20px 0px;
+}
+
+.btn{
+    height: 48px;
+    width: 200px;
+    font-size: 16px;
+    color:#FFFFFF;
+    background-color: #FC95C4;
+    padding: 10px 0px;
+    margin-left: -270px;
+}

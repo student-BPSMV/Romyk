@@ -1,0 +1,69 @@
+.serv_taital{
+    height: 56px;
+    width: 760px;
+    text-align: left;
+    color: #373736;
+    font-size: 40px;
+    font-weight: 600;
+    font-family: "Poppins" , sans-serif;
+    padding-left: 30px;
+
+}
+
+.serv_para{
+    height: 24px;
+    width: 940px;
+    text-align: left;
+    color: #373736;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Poppins" , sans-serif;
+    margin-top: -30px;
+    margin-bottom: 30px;
+    padding-left: 30px;
+
+}
+
+.card_collection{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-bottom: 50px;
+
+}
+
+.c1{
+    height: 152px;
+    width: 330px;
+    color: #666666;
+    font-size: 14px;
+    font-family:"Poppins" , sans-serif;
+    padding: 0px 15px;
+    border: 2px solid #FC95C4;
+}
+
+.c-body{
+    padding: 20px;
+
+}
+
+.c-title{
+    color: #373736;
+    font-family: "Poppins" , sans-serif;
+    font-size: 20px;
+    padding: 0px 0px 10px;
+}
+
+.c-text{
+    text-align: left;
+}
+
+.c-button{
+    margin-left: 450px;
+    margin-bottom: 70px;
+}
+
+.fa-solid{
+    color:#FC95C4;
+}
